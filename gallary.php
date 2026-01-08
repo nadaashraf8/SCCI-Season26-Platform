@@ -84,7 +84,11 @@
 
         <!-- ================= Slider Section ================= -->
         <section class="eventsSection" aria-label="Events">
-            <h2 class="eventsTitle">Our Events</h2>
+            <div class="eventsHeader">
+                <div class="dividerLine left"></div>
+                <h2 class="eventsTitle">Our Events</h2>
+                <div class="dividerLine right"></div>
+            </div>
             <div class="sliderContainer">
                 <button class="sliderBtn prev" aria-label="Previous Slide"></button>
                 <div class="cardsWrapper">
@@ -113,7 +117,7 @@
                 <button class="sliderBtn next" aria-label="Next Slide"></button>
             </div>
         </section>
-        <div class="section-divider"></div>
+        <div class="sectionDivider" id="cardsDivider"></div>
         <!-- ================= Cards Section ================= -->
         <section class="polaroidGallery" aria-label="Photo Gallery">
             <div class="polaroidContainer" id="cardsContainer">
@@ -126,19 +130,22 @@
         <div id="comingSoonModal" class="modalOverlay" aria-hidden="true">
             <div class="modalContent card">
                 <h2 class="modalTitle">Coming Soon</h2>
-                <div class="section-divider"></div>
+                <div class="sectionDivider"></div>
                 <div class="modalBody">
                     <p class="modalText">We are preparing something magical for you.</p>
                 </div>
-                <button id="closeModalBtn" class="btn btn-primary" style="width: 100%; margin-top: 20px;">Go
+                <button id="closeModalBtn" class="btn btnPrimary" style="width: 100%; margin-top: 20px;">Go
                     Back</button>
             </div>
         </div>
         <!-- ================= Lightbox Modal ================= -->
-        <div id="lightboxModal" class="lightbox-overlay" aria-hidden="true">
-            <span class="lightbox-close">&times;</span>
-            <img id="lightboxImage" class="lightbox-image" src="" alt="Magnified View">
+        <div id="lightboxModal" class="lightboxOverlay" aria-hidden="true">
+            <span class="lightboxClose">&times;</span>
+            <img id="lightboxImage" class="lightboxImage" src="" alt="Magnified View">
         </div>
+
+
+
     </main>
 
     <script src="assets/js/gallary.js?v=<?php echo time(); ?>" defer></script>

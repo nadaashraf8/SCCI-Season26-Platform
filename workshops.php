@@ -58,7 +58,7 @@ $result = mysqli_query($connect, $select);
 
                         <div class="card-content">
                             <a href="workshopsDeatials.php?category_id=<?php echo $workshops['workshop_id'] ?>"
-                                class="btn btn-primary btn-sm">Explore More</a>
+                                class="btn btnPrimary btn-sm">Explore More</a>
                         </div>
                     </div>
 

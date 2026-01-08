@@ -357,14 +357,14 @@ p {
 }
 
 /* Primary Button */
-.btn-primary {
+.btnPrimary {
     background: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
     color: var(--color-white);
     border-color: rgba(255, 255, 255, 0.1);
     box-shadow: 0 4px 15px rgba(197, 37, 37, 0.3);
 }
 
-.btn-primary:hover {
+.btnPrimary:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 20px rgba(197, 37, 37, 0.5);
     border-color: rgba(255, 255, 255, 0.3);
@@ -592,9 +592,9 @@ hr::after {
 }
 
 /* ===============================================================================
-   💠 DECORATIVE SEPARATOR (.section-divider) - Mapping to same style
+   💠 DECORATIVE SEPARATOR (.sectionDivider) - Mapping to same style
    =============================================================================== */
-.section-divider {
+.sectionDivider {
     /* Use the same logic, or just compose it. 
        Since this is a DIV, we can just put an HR inside it? 
        Or style it identically.
@@ -620,7 +620,7 @@ hr::after {
     opacity: 0.9;
 }
 
-.section-divider::before {
+.sectionDivider::before {
     content: '';
     position: absolute;
     top: 50%;
@@ -635,7 +635,7 @@ hr::after {
     z-index: 2;
 }
 
-.section-divider::after {
+.sectionDivider::after {
     content: '';
     position: absolute;
     top: 50%;

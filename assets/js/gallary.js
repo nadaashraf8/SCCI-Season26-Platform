@@ -29,7 +29,8 @@ document.addEventListener("DOMContentLoaded", () => {
         lightboxModal: document.getElementById("lightboxModal"),
         lightboxImg: document.getElementById("lightboxImage"),
         closeModalBtn: document.getElementById("closeModalBtn"),
-        lightboxClose: document.querySelector(".lightbox-close")
+        lightboxClose: document.querySelector(".lightboxClose"),
+        cardsDivider: document.getElementById("cardsDivider")
     };
 
     let state = {
@@ -85,6 +86,7 @@ document.addEventListener("DOMContentLoaded", () => {
             });
             DOM.cardsContainer.innerHTML = "";
             DOM.eventsSection.classList.remove("eventsVisible");
+            DOM.cardsDivider.classList.remove("visible");
         });
     });
 
@@ -100,6 +102,7 @@ document.addEventListener("DOMContentLoaded", () => {
             updateCards(state.currentEventKey);
 
             DOM.eventsSection.classList.add("eventsVisible");
+            DOM.cardsDivider.classList.add("visible");
             DOM.eventsSection.scrollIntoView({ behavior: "smooth" });
         });
     });
